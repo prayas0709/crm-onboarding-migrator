@@ -1,0 +1,178 @@
+[
+ {
+  "type": "contacts",
+  "properties": {
+   "email": "anika.dubois16@pioneerorthodontic.example",
+   "firstname": "Existing",
+   "lastname": "Record"
+  }
+ },
+ {
+  "type": "contacts",
+  "properties": {
+   "email": "noah.nguyen52@brightdentistry93.example",
+   "firstname": "Existing",
+   "lastname": "Record"
+  }
+ },
+ {
+  "type": "contacts",
+  "properties": {
+   "email": "lena.jones80@harborclinic97.example",
+   "firstname": "Existing",
+   "lastname": "Record"
+  }
+ },
+ {
+  "type": "contacts",
+  "properties": {
+   "email": "ruby.khan109@brightstudio34.example",
+   "firstname": "Existing",
+   "lastname": "Record"
+  }
+ },
+ {
+  "type": "contacts",
+  "properties": {
+   "email": "leo.muller119@summitstudio69.example",
+   "firstname": "Existing",
+   "lastname": "Record"
+  }
+ },
+ {
+  "type": "contacts",
+  "properties": {
+   "email": "tara.novak127@cedarfamily89.example",
+   "firstname": "Existing",
+   "lastname": "Record"
+  }
+ },
+ {
+  "type": "contacts",
+  "properties": {
+   "email": "noah.miller136@brightsmiles28.example",
+   "firstname": "Existing",
+   "lastname": "Record"
+  }
+ },
+ {
+  "type": "contacts",
+  "properties": {
+   "email": "sam.brown140@summitoral78.example",
+   "firstname": "Existing",
+   "lastname": "Record"
+  }
+ },
+ {
+  "type": "contacts",
+  "properties": {
+   "email": "ivy.patel158@harbororal99.example",
+   "firstname": "Existing",
+   "lastname": "Record"
+  }
+ },
+ {
+  "type": "contacts",
+  "properties": {
+   "email": "sofia.rossi191@cedarsmiles48.example",
+   "firstname": "Existing",
+   "lastname": "Record"
+  }
+ },
+ {
+  "type": "contacts",
+  "properties": {
+   "email": "noah.silva208@harborsmiles72.example",
+   "firstname": "Existing",
+   "lastname": "Record"
+  }
+ },
+ {
+  "type": "contacts",
+  "properties": {
+   "email": "maya.kim214@urbandental16.example",
+   "firstname": "Existing",
+   "lastname": "Record"
+  }
+ },
+ {
+  "type": "companies",
+  "properties": {
+   "name": "BRIGHT DENTAL 25",
+   "legacy_id": "C1020",
+   "country": "US"
+  }
+ },
+ {
+  "type": "companies",
+  "properties": {
+   "name": "SUMMIT ORAL 71",
+   "legacy_id": "C1062",
+   "country": "US"
+  }
+ },
+ {
+  "type": "companies",
+  "properties": {
+   "name": "HARBOR FAMILY 56",
+   "legacy_id": "C1063",
+   "country": "US"
+  }
+ },
+ {
+  "type": "companies",
+  "properties": {
+   "name": "SUMMIT CLINIC 67",
+   "legacy_id": "C1076",
+   "country": "US"
+  }
+ },
+ {
+  "type": "companies",
+  "properties": {
+   "name": "PIONEER HEALTH 95",
+   "legacy_id": "C1092",
+   "country": "US"
+  }
+ },
+ {
+  "type": "companies",
+  "properties": {
+   "name": "HARBOR ORAL 20",
+   "legacy_id": "C1116",
+   "country": "US"
+  }
+ },
+ {
+  "type": "companies",
+  "properties": {
+   "name": "HARBOR DENTISTRY 28",
+   "legacy_id": "C1167",
+   "country": "US"
+  }
+ },
+ {
+  "type": "companies",
+  "properties": {
+   "name": "PRIME CARE 94",
+   "legacy_id": "C1190",
+   "country": "US"
+  }
+ },
+ {
+  "type": "companies",
+  "properties": {
+   "name": "VISTA DENTAL 85",
+   "legacy_id": "C1206",
+   "country": "US"
+  }
+ },
+ {
+  "type": "companies",
+  "properties": {
+   "name": "CEDAR ORTHODONTICS 63",
+   "legacy_id": "C1207",
+   "country": "US"
+  }
+ }
+]

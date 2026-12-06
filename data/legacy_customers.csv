@@ -1,0 +1,241 @@
+cust_id,cust_name,contact_name,email,phone,country,status,created,annual_rev,owner_code
+C1000,Northern Family 82,Ruby Costa, ruby.costa0@northernfamily82.example ,+44 563 387 5004,United Kingdom,A,20/12/2017,"6,473,000",RK
+C1001,Cedar Studio 79,Rohan Khan,rohan.khan1@cedarstudio79.example,+44 316 372 6516,United Kingdom,P,2015-12-06,,RK
+C1002,Northern Clinic 3,Noah Costa, noah.costa2@northernclinic3.example ,8330434839,IN,A,2022-07-27,,PS
+C1003,Northern Dental 57,Noah Jones,noah.jones3@northerndental57.example,+61 427 918 0588,Australia,A,2022-01-08,,JM
+C1004,Urban Health 78,Leo Iyer,leo.iyer4@urbanhealth78.example,19838483726,USA,P,3 Jun 2021,"7,174,000",AL
+C1005,Cedar Care 96,"Miller, Ethan",ethan.miller5@cedarcare96.example,14326865635,U.S.,A,11 Jan 2019,,AL
+C1006,Harbor Smiles 11,Liam Garcia,LIAM.GARCIA6@HARBORSMILES11.EXAMPLE,+61 464 628 8975,Australia,A,06/12/2014,,PS
+C1007,Cedar Dental 44,Ethan Garcia,ethan.garcia7@cedardental44.example,+1 408 312 4023,U.S.,X,2018-09-25,346000,AL
+C1008,Prime Health 71,Aarav Sharma,aarav.sharma8@primehealth71.example,916-786-8433,U.S.,A,13/03/2024,"3,114,000",JM
+C1009,Northern Orthodontics 77,"Novak, Tara",Tara.Novak at northernorthodonti.example,447-045-5853,USA,A,2017-06-06,"7,185,000",PS
+C1010,Clear Orthodontics 12,"Sharma, Sam", sam.sharma10@clearorthodontics1.example ,+61 631 982 9657,Australia,A,2023-11-05,,JM
+C1011,Bright Clinic 82,"Sharma, Liam",liam.sharma11@brightclinic82.example,+44 208 374 0718,Narnia,X,24 Feb 2022,"5,928,000",PS
+C1012,Clear Oral 88,"Novak, Anika",,+1 392 544 9920,Canada,A,2021-05-22,$16.5M,RK
+C1013,Northern Care 40,Leo Garcia,leo.garcia13@northerncare40.example,+1 671 874 6331,Canada,A,2022-05-12,316k,RK
+C1014,Bright Oral 88,Aarav Rossi,Aarav@@brightoral88.example,+49 765 150 5561,Germany,X,10/12/2014,449k,AL
+C1015,Bright Orthodontics 82,"Garcia, Ethan",ethan.garcia7@cedardental44.example,+1 885 356 0688,United States,X,24/01/2015,,PS
+C1016,Pioneer Orthodontics 39,Anika Dubois, anika.dubois16@pioneerorthodontic.example ,15478612213,US,C,11/08/2017,"3,660,000",AL
+C1017,Harbor Family 34,"Iyer, Liam",liam.garcia6@harborsmiles11.example,+61 866 836 4507,Australia,C,22 Mar 2019,473k,RK
+C1018,Summit Dental 55,Nora Sharma,,+49 901 687 7313,Germany,A,4 Nov 2022,"8,187,000",PS
+C1019,Summit Orthodontics 68,Omar Brown,omar.brown19@summitorthodontics.example,(314) 893-6439,USA,A,15/05/2022,"4,586,000",JM
+C1020,Bright Dental 25,Ben Brown,ben.brown20@brightdental25.example,+49 343 653 7056,Deutschland,X,01/04/2020,$7.8M,PS
+C1021,Maple Orthodontics 14,Leo Muller,leo.muller21@mapleorthodontics1.example,+44 576 092 6030,England,A,2020-01-23,"7,560,000",AL
+C1022,Prime Oral 5,"Jones, Ivy",Ivy@@primeoral5.example,+44 772 101 4156,UK,C,12/07/2017,$2.8M,RK
+C1023,Prime Oral 4,"Kim, Rohan",noah.jones3@northerndental57.example,+44 260 710 4319,United Kingdom,A,2018-06-20,318000,JM
+C1024,Prime Oral 50,Sofia Singh,,+44 472 042 9355,United Kingdom,A,2023-02-17,114k,AL
+C1025,Clear Orthodontics 80,Mia Garcia,MIA.GARCIA25@CLEARORTHODONTICS8.EXAMPLE,14326793814,U.S.,A,12/05/2023,"5,303,000",PS
+C1026,Pioneer Smiles 51,Nora Khan,NORA.KHAN26@PIONEERSMILES51.EXAMPLE,(901) 073-7504,United States,,20 Apr 2014,,AL
+C1027,Harbor Dental 48,"Kim, Sofia",sofia.kim27@harbordental48.example,+1 293 056 5294,USA,A,18/08/2014,,JM
+C1028,Silver Orthodontics 86,Arjun Silva,arjun.silva28@silverorthodontics.example,+1 766 053 6630,US,A,2020-02-27,465000,PS
+C1029,Prime Health 22,Liam Kim,LIAM.KIM29@PRIMEHEALTH22.EXAMPLE,+49 367 342 0750,Deutschland,A,2023-12-27,"4,735,000",PS
+C1030,Summit Dentistry 46,Arjun Jones,ARJUN.JONES30@SUMMITDENTISTRY46.EXAMPLE,280-516-9784,US,,14/04/2023,724000,JM
+C1031,Cedar Studio 59,Leo Muller,leo.muller31@cedarstudio59.example,555-CALL,Canada,X,24/02/2016,"9,181,000",JM
+C1032,Harbor Clinic 63,Lena Garcia, lena.garcia32@harborclinic63.example ,359-425-9472,U.S.,C,19/04/2021,"9,343,000",PS
+C1033,Vista Family 49,"Silva, Ivy", ivy.silva33@vistafamily49.example ,+49 778 891 4865,Deutschland,P,05/10/2019,$8.3M,AL
+C1034,Prime Dental 96,Omar Iyer,OMAR.IYER34@PRIMEDENTAL96.EXAMPLE,+91-88502-73900,Narnia,C,4 May 2019,"9,329,000",PS
+C1035,Summit Clinic 2,"Singh, Lena",lena.singh35@summitclinic2.example,9112464008,IN,C,15 Oct 2024,580000,JM
+C1036,Summit Dental 14,Ivy Muller, ivy.muller36@summitdental14.example ,+49 838 986 9284,Atlantis,X,26/12/2014,782000,RK
+C1037,Maple Care 83,Zoe Garcia,ZOE.GARCIA37@MAPLECARE83.EXAMPLE,+1 248 684 4318,USA,A,27 Apr 2018,$11.4M,PS
+C1038,Cedar Oral 68,Omar Costa,,+49 594 369 9192,Germany,A,4 Feb 2014,"6,245,000",JM
+C1039,Clear Studio 98,Isla Patel,isla.patel39@clearstudio98.example,(813) 331-0014,US,A,26 Feb 2016,259000,AL
+C1040,Prime Family 42,Nora Patel,nora.patel40@primefamily42.example,+91-69060-68157,India,C,2023-04-23,"5,274,000",AL
+C1041,Cedar Smiles 63,Aarav Kim,aarav.kim41@cedarsmiles63.example,17849243372,USA,X,26 Aug 2015,177k,RK
+C1042,Pioneer Care 39,Mia Sharma, mia.sharma42@pioneercare39.example ,15728990595,United States,P,24/09/2024,$9.4M,RK
+C1043,Maple Orthodontics 97,Jack Khan,jack.khan43@mapleorthodontics9.example,+44 435 985 2353,United Kingdom,X,2015-03-22,384k,AL
+C1044,Maple Care 50,"Garcia, Sofia",sofia.garcia44@maplecare50.example,+44 584 702 4960,England,A,19 Dec 2020,817000,RK
+C1045,Vista Smiles 54,Rohan Silva,ROHAN.SILVA45@VISTASMILES54.EXAMPLE,+49 667 709 6825,Germany,P,02/02/2021,606000,RK
+C1046,Northern Dental 82,"Singh, Kabir",kabir.singh46@northerndental82.example,+61 873 268 1950,Australia,,2020-07-02,"7,530,000",AL
+C1047,Silver Oral 28,"Muller, Jack", jack.muller47@silveroral28.example ,+49 983 256 7482,Deutschland,A,23/05/2017,$6.8M,AL
+C1048,Pioneer Oral 63,Omar Brown,omar.brown48@pioneeroral63.example,+44 446 019 5285,England,C,sometime in 2019,"5,356,000",PS
+C1049,Pioneer Clinic 27,Sam Okafor,sam.okafor49@pioneerclinic27.example,384-373-8171,USA,A,2020-04-27,"8,670,000",RK
+C1050,Northern Studio 95,Anika Rossi, anika.rossi50@northernstudio95.example ,+44 675 661 2500,England,A,2024-12-11,298k,PS
+C1051,Pioneer Oral 68,Sofia Kim,sofia.kim51@pioneeroral68.example,00918564804457,IN,A,28 May 2022,"4,770,000",AL
+C1052,Bright Dentistry 93,Noah Nguyen,noah.nguyen52@brightdentistry93.example,+91 84100 37908,IN,C,22 Nov 2016,755000,PS
+C1053,Vista Dental 48,"Garcia, Mia",mia.garcia53@vistadental48.example,+1 642 605 0699,USA,P,2023-09-02,842000,RK
+C1054,Northern Smiles 11,Anika Dubois,Anika.Dubois@northernsmiles11,(800) 113-1270,U.S.,X,15 Apr 2023,$12.3M,RK
+C1055,Bright Dental 2,Tara Silva, tara.silva55@brightdental2.example ,+1 844 927 9055,Canada,P,2024-03-05,474k,AL
+C1056,Bright Studio 84,Nora Silva,nora.silva56@brightstudio84.example,00912294963666,Atlantis,A,09/06/2014,,PS
+C1057,Pioneer Health 11,Ruby Singh,ruby.singh57@pioneerhealth11.example,555-CALL,IN,P,18/02/2022,,AL
+C1058,Harbor Care 25,"Khan, Jack", jack.khan58@harborcare25.example ,+1 882 307 5157,Canada,A,01/10/2019,"9,721,000",RK
+C1059,Silver Smiles 58,Ethan Silva,ethan.silva59@silversmiles58.example,+44 605 326 1000,England,A,2021-08-28,,PS
+C1060,Silver Clinic 58,"Jones, Tara",tara.jones60@silverclinic58.example,520-450-8004,US,A,2015-03-11,187k,AL
+C1061,Clear Family 62,Ethan Novak,ben.brown20@brightdental25.example,2730231952,IN,A,2020-01-21,$8.8M,PS
+C1062,Summit Oral 71,Zoe Patel,zoe.patel62@summitoral71.example,6663204945,India,A,11/02/2021,,RK
+C1063,Harbor Family 56,Sofia Silva,sofia.silva63@harborfamily56.example,3646204207,IN,C,1 Aug 2016,"3,468,000",AL
+C1064,Northern Care 92,Noah Rossi, noah.rossi64@northerncare92.example ,16232939430,USA,X,27 Jul 2022,368k,JM
+C1065,Summit Orthodontics 32,"Singh, Mia", mia.singh65@summitorthodontics.example ,799-058-7811,U.S.,X,25 Jun 2017,,JM
+C1066,Bright Care 12,"Miller, Ruby",RUBY.MILLER66@BRIGHTCARE12.EXAMPLE,+61 201 340 9978,Australia,X,2021-02-12,556k,AL
+C1067,Silver Clinic 70,Sofia Garcia,sofia.garcia67@silverclinic70.example,962-066-9980,US,A,2019-06-13,,JM
+C1068,Vista Family 32,Jack Miller,jack.miller68@vistafamily32.example,+91 71821 56380,India,A,25/07/2020,,AL
+C1069,Maple Smiles 67,"Garcia, Maya",MAYA.GARCIA69@MAPLESMILES67.EXAMPLE,+61 652 109 8417,Australia,P,05/09/2015,$8.2M,RK
+C1070,Harbor Health 91,Omar Novak,omar.novak70@harborhealth91.example,+44 974 035 3388,United Kingdom,C,2020-01-12,$11.8M,PS
+C1071,Summit Health 9,"Sharma, Maya",maya.sharma71@summithealth9.example,+91 87518 32655,India,X,20/10/2017,210k,JM
+C1072,Urban Smiles 64,Mia Costa,mia.costa72@urbansmiles64.example,849-916-7745,U.S.,A,18 Sep 2020,$16.7M,PS
+C1073,Silver Studio 49,"Miller, Nora",nora.miller73@silverstudio49.example,+61 793 536 0004,Australia,A,18 May 2022,478k,AL
+C1074,Cedar Dental 87,Lena Kim,LENA.KIM74@CEDARDENTAL87.EXAMPLE,14367679958,Narnia,A,03/06/2019,601k,PS
+C1075,Harbor Health 25,"Jones, Nora",nora.jones75@harborhealth25.example,+61 790 600 4804,Australia,A,2023-01-22,,PS
+C1076,Summit Clinic 67,"Garcia, Mia",mia.garcia76@summitclinic67.example,+44 328 779 6009,United Kingdom,A,2017-06-09,"5,743,000",RK
+C1077,Harbor Dentistry 75,"Patel, Aarav",aarav.patel77@harbordentistry75.example,+49 533 029 2507,Deutschland,P,2023-05-16,$19.4M,RK
+C1078,Clear Clinic 22,"Muller, Aarav",aarav.muller78@clearclinic22.example,+1 885 158 6561,Canada,,08/09/2019,245000,AL
+C1079,Harbor Clinic 12,Rohan Miller, rohan.miller79@harborclinic12.example ,19325536693,U.S.,P,08/04/2022,$9.8M,PS
+C1080,Harbor Clinic 97,Lena Jones, lena.jones80@harborclinic97.example ,+49 809 240 6123,Deutschland,A,3 Feb 2024,$10.4M,JM
+C1081,Prime Dentistry 37,Nora Miller,nora.miller81@primedentistry37.example,+44 442 055 6073,United Kingdom,A,06/02/2024,167000,PS
+C1082,Summit Dentistry 95,"Brown, Kabir",,+49 597 846 9501,Deutschland,A,2023-10-23,300000,RK
+C1083,Maple Health 12,Isla Muller,isla.muller83@maplehealth12.example,+49 787 803 6827,Germany,A,6 May 2022,"4,656,000",AL
+C1084,Harbor Orthodontics 18,Mia Nguyen, mia.nguyen84@harbororthodontics.example ,5087254229,India,A,18/02/2024,"3,793,000",JM
+C1085,Cedar Care 6,"Kim, Aarav",AARAV.KIM85@CEDARCARE6.EXAMPLE,00919125779542,India,A,25/08/2014,191k,RK
+C1086,Pioneer Dental 46,Kabir Costa,kabir.costa86@pioneerdental46.example,+1 512 006 2452,Canada,A,20/12/2018,$12.6M,PS
+C1087,Harbor Dental 6,Chloe Silva, chloe.silva87@harbordental6.example ,+61 237 672 4991,Australia,X,05/03/2017,"7,191,000",PS
+C1088,Urban Health 55,"Patel, Aarav",AARAV.PATEL88@URBANHEALTH55.EXAMPLE,+91-71702-26407,IN,C,3 Aug 2017,238k,JM
+C1089,Urban Orthodontics 73,Isla Iyer,isla.iyer89@urbanorthodontics7.example,14458033712,U.S.,C,12 Jul 2023,"8,505,000",PS
+C1090,Harbor Orthodontics 84,"Garcia, Isla", isla.garcia90@harbororthodontics.example ,+61 587 389 1899,Australia,P,26/02/2024,187000,RK
+C1091,Harbor Studio 61,"Rossi, Ruby",ruby.rossi91@harborstudio61.example,+49 830 500 9374,Germany,X,3 Jul 2016,$12.3M,JM
+C1092,Pioneer Health 95,"Muller, Sofia",sofia.muller92@pioneerhealth95.example,+91-29515-85910,India,A,23/04/2019,71000,AL
+C1093,Maple Dentistry 19,"Costa, Noah",,+1 900 527 8700,USA,A,22 Nov 2023,,JM
+C1094,Harbor Orthodontics 17,"Jones, Rohan",rohan.jones94@harbororthodontics.example,7759765505,IN,A,08/01/2017,359k,AL
+C1095,Pioneer Studio 74,Jack Silva,jack.silva95@pioneerstudio74.example,(336) 915-4321,U.S.,A,sometime in 2019,$13.6M,AL
+C1096,Harbor Care 45,Jack Kim,JACK.KIM96@HARBORCARE45.EXAMPLE,+1 876 942 9124,Canada,A,22/09/2023,,AL
+C1097,Prime Smiles 63,"Dubois, Chloe",chloe.dubois97@primesmiles63.example,+1 224 303 0673,Canada,C,2024-02-07,801000,AL
+C1098,Maple Health 83,Aarav Khan,aarav.khan98@maplehealth83.example,(555) 076-9520,US,A,20/11/2015,844000,JM
+C1099,Bright Dentistry 79,Dev Iyer,dev.iyer99@brightdentistry79.example,3023281556,IN,C,28 Oct 2024,207000,AL
+C1100,Northern Orthodontics 47,Ben Okafor,ben.okafor100@northernorthodonti.example,+61 608 715 2361,Australia,C,2 Feb 2016,$6.5M,PS
+C1101,Northern Dental 45,"Rossi, Isla",,15567350101,US,X,8 Jan 2019,435000,AL
+C1102,Pioneer Care 42,Zoe Muller,zoe.muller102@pioneercare42.example,+49 939 274 2441,Deutschland,A,06/04/2021,$19.1M,JM
+C1103,Summit Orthodontics 88,Ivy Dubois,IVY.DUBOIS103@SUMMITORTHODONTICS.EXAMPLE,+1 442 851 2761,Canada,A,23/11/2024,393000,PS
+C1104,Urban Dentistry 90,Lena Muller,LENA.MULLER104@URBANDENTISTRY90.EXAMPLE,+61 311 728 6023,Australia,X,4 Sep 2022,412000,AL
+C1105,Maple Smiles 6,Aarav Silva,AARAV.SILVA105@MAPLESMILES6.EXAMPLE,+1 605 078 4856,U.S.,P,18/06/2020,442000,PS
+C1106,Harbor Care 85,Ethan Novak, ethan.novak106@harborcare85.example ,+61 885 785 7907,Australia,C,18/10/2019,$3.7M,AL
+C1107,Vista Care 79,"Costa, Omar",lena.garcia32@harborclinic63.example,17897932185,United States,C,8 Jun 2016,$15.3M,RK
+C1108,Silver Clinic 90,"Garcia, Mia",ruby.singh57@pioneerhealth11.example,00919146471772,India,A,12/03/2024,428k,AL
+C1109,Bright Studio 34,Ruby Khan,RUBY.KHAN109@BRIGHTSTUDIO34.EXAMPLE,+1 743 471 8713,United States,P,25/10/2018,382k,RK
+C1110,Silver Studio 17,"Muller, Chloe",chloe.muller110@silverstudio17.example,00913351176686,IN,X,19 Feb 2014,"8,817,000",JM
+C1111,Summit Health 97,Arjun Singh,ben.brown20@brightdental25.example,+1 880 485 6711,Canada,A,04/01/2023,$15.1M,RK
+C1112,Urban Clinic 53,Ruby Dubois,ruby.dubois112@urbanclinic53.example,753-802-8484,USA,A,22/05/2020,$14.1M,PS
+C1113,Maple Orthodontics 26,Mia Costa,MIA.COSTA113@MAPLEORTHODONTICS2.EXAMPLE,+49 992 553 7805,Germany,C,19/07/2015,"5,324,000",RK
+C1114,Harbor Care 8,"Okafor, Isla", isla.okafor114@harborcare8.example ,+49 397 208 2734,Germany,C,25 Mar 2016,261000,JM
+C1115,Prime Oral 88,Zoe Silva,zoe.silva115@primeoral88.example,+49 227 439 5824,Deutschland,A,5 Apr 2022,$11.7M,PS
+C1116,Harbor Oral 20,Ben Nguyen,ben.nguyen116@harbororal20.example,+61 305 138 8147,Australia,A,07/02/2021,"5,712,000",PS
+C1117,Urban Orthodontics 5,"Muller, Ethan",ethan.muller117@urbanorthodontics5.example,+1 732 402 5577,Canada,A,04/03/2019,,JM
+C1118,Cedar Dental 5,Lena Novak, lena.novak118@cedardental5.example ,895-152-5215,USA,X,05/05/2021,$4.3M,JM
+C1119,Summit Studio 69,Leo Muller,LEO.MULLER119@SUMMITSTUDIO69.EXAMPLE,00918832388310,India,A,2021-12-19,755000,RK
+C1120,Clear Orthodontics 73,"Jones, Lena",lena.jones120@clearorthodontics7.example,+49 539 803 1951,Germany,A,06/12/2023,$15.3M,RK
+C1121,Harbor Clinic 94,"Nguyen, Maya",maya.nguyen121@harborclinic94.example,+49 433 351 0707,Deutschland,A,2023-11-03,$12.7M,PS
+C1122,Summit Orthodontics 89,Tara Singh,tara.singh122@summitorthodontics.example,+1 466 849 8114,Canada,A,15 Oct 2017,$2.7M,RK
+C1123,Vista Family 85,Liam Muller,liam.muller123@vistafamily85.example,+49 247 901 7669,Deutschland,P,2016-06-18,$15.1M,JM
+C1124,Silver Health 31,"Okafor, Ivy", ivy.okafor124@silverhealth31.example ,8452523596,IN,P,26 Sep 2019,"3,500,000",JM
+C1125,Prime Family 87,Leo Silva, leo.silva125@primefamily87.example ,+44 446 189 5744,United Kingdom,A,21 Dec 2024,$2.8M,JM
+C1126,Northern Dentistry 58,Tara Garcia,tara.garcia126@northerndentistry5.example,905-720-4239,USA,P,19 Dec 2016,,RK
+C1127,Cedar Family 89,"Novak, Tara",tara.novak127@cedarfamily89.example,12852380248,United States,X,19/01/2018,396k,PS
+C1128,Clear Orthodontics 47,"Novak, Leo",leo.novak128@clearorthodontics4.example,+91-61397-86250,India,A,22 Aug 2022,$3.5M,RK
+C1129,Maple Oral 99,Nora Garcia,Nora.Garcia at mapleoral99.example,+61 795 431 8196,Australia,A,6 Nov 2016,429k,RK
+C1130,Summit Clinic 69,Rohan Kim,rohan.kim130@summitclinic69.example,+1 435 161 8093,Canada,P,24/10/2017,854000,AL
+C1131,Maple Clinic 83,Isla Novak,isla.novak131@mapleclinic83.example,+1 399 849 3341,U.S.,X,2023-02-12,766000,RK
+C1132,Northern Dental 58,Leo Silva,leo.silva132@northerndental58.example,(287) 173-4558,United States,A,10 Apr 2022,$6.1M,RK
+C1133,Prime Smiles 75,Liam Silva,LIAM.SILVA133@PRIMESMILES75.EXAMPLE,+91-50585-41792,IN,P,20/12/2024,"6,730,000",AL
+C1134,Bright Oral 26,Liam Jones,liam.jones134@brightoral26.example,+44 584 090 1536,UK,X,9 Sep 2024,413000,JM
+C1135,Silver Dental 92,"Kim, Ben",ben.kim135@silverdental92.example,(457) 715-5721,U.S.,C,12/04/2020,527k,PS
+C1136,Bright Smiles 28,Noah Miller,noah.miller136@brightsmiles28.example,+49 217 039 8155,Deutschland,P,2024-04-01,"6,491,000",PS
+C1137,Clear Studio 93,Leo Okafor,,+1 837 792 1796,Canada,X,01/04/2017,"4,749,000",JM
+C1138,Silver Care 29,"Patel, Leo",leo.patel138@silvercare29.example,16027071122,United States,,4 Jun 2022,855000,JM
+C1139,Urban Orthodontics 59,"Costa, Tara",tara.costa139@urbanorthodontics5.example,228-731-3619,USA,C,2022-06-22,$4.2M,AL
+C1140,Summit Oral 78,"Brown, Sam",sam.brown140@summitoral78.example,2110193867,IN,C,7 Nov 2023,218k,JM
+C1141,Cedar Orthodontics 91,Lena Brown,tara.silva55@brightdental2.example,(761) 272-7954,United States,A,01/09/2020,$11.1M,JM
+C1142,Bright Family 55,"Garcia, Ivy",ivy.garcia142@brightfamily55.example,+61 923 808 3681,Narnia,A,09/12/2014,$20.8M,RK
+C1143,Bright Smiles 89,Rohan Silva,rohan.silva143@brightsmiles89.example,+44 391 641 1180,UK,,2015-03-18,"8,763,000",JM
+C1144,Silver Clinic 57,Nora Novak,nora.novak144@silverclinic57.example,n/a,India,A,6 Feb 2015,"5,777,000",RK
+C1145,Maple Smiles 73,"Novak, Maya",maya.novak145@maplesmiles73.example,+1 242 558 2254,U.S.,A,2016-09-22,"3,392,000",PS
+C1146,Vista Oral 34,"Muller, Chloe",chloe.muller146@vistaoral34.example,+49 734 077 7117,Deutschland,,16/02/2020,"4,536,000",JM
+C1147,Cedar Care 44,"Okafor, Chloe",chloe.okafor147@cedarcare44.example,12345,India,C,2019-04-04,156k,AL
+C1148,Vista Family 9,Kabir Silva, kabir.silva148@vistafamily9.example ,280-708-3792,U.S.,,2020-06-24,692k,JM
+C1149,Maple Oral 18,"Patel, Kabir",Kabir.Patel at mapleoral18.example,+1 360 205 7317,Canada,C,7 Nov 2021,397k,AL
+C1150,Bright Dentistry 23,Sam Iyer,sam.iyer150@brightdentistry23.example,+44 723 029 4977,England,C,2020-03-09,,PS
+C1151,Summit Care 55,Sam Patel, sam.patel151@summitcare55.example ,+91-69324-61061,India,A,2015-05-25,,JM
+C1152,Vista Health 76,"Singh, Zoe",zoe.singh152@vistahealth76.example,+1 819 496 2436,Canada,C,2018-11-27,767000,RK
+C1153,Cedar Family 30,"Rossi, Rohan",rohan.rossi153@cedarfamily30.example,+1 862 355 6752,Canada,X,2017-05-04,159k,RK
+C1154,Pioneer Family 91,"Costa, Dev",dev.costa154@pioneerfamily91.example,+91-22651-48339,India,A,2018-11-09,891000,RK
+C1155,Clear Dental 23,"Sharma, Ethan",ETHAN.SHARMA155@CLEARDENTAL23.EXAMPLE,+61 630 011 1327,Australia,A,11/06/2022,477000,AL
+C1156,Clear Studio 7,"Nguyen, Ethan",ethan.nguyen156@clearstudio7.example,+1 787 239 8026,US,A,2014-04-10,275k,RK
+C1157,Vista Oral 73,"Nguyen, Lena",lena.nguyen157@vistaoral73.example,+44 373 486 8850,UK,A,17/04/2014,$7.3M,AL
+C1158,Harbor Oral 99,Ivy Patel,ivy.patel158@harbororal99.example,+1 858 409 5140,U.S.,C,6 Mar 2017,,AL
+C1159,Clear Smiles 85,Jack Brown,JACK.BROWN159@CLEARSMILES85.EXAMPLE,+1 575 765 8759,Canada,A,21/02/2021,144k,JM
+C1160,Vista Family 56,"Nguyen, Tara",tara.nguyen160@vistafamily56.example,ext 22,India,A,25/07/2016,,JM
+C1161,Cedar Care 24,"Novak, Ethan",ethan.novak161@cedarcare24.example,n/a,US,X,11/10/2016,226000,PS
+C1162,Urban Dental 5,"Silva, Aarav",aarav.silva162@urbandental5.example,00916545956641,India,A,25 Jul 2024,$2.3M,AL
+C1163,Silver Dentistry 40,"Iyer, Omar", omar.iyer163@silverdentistry40.example ,+61 725 280 8757,Australia,X,sometime in 2019,"2,221,000",AL
+C1164,Cedar Dental 26,Lena Nguyen,lena.nguyen164@cedardental26.example,+1 964 975 5459,USA,C,03/09/2023,$8.4M,AL
+C1165,Cedar Studio 73,Omar Patel,omar.patel165@cedarstudio73.example,13284851390,United States,A,13 Mar 2020,$7.6M,PS
+C1166,Bright Clinic 78,Ruby Jones,,+1 408 195 0038,Canada,C,2017-09-15,111k,PS
+C1167,Harbor Dentistry 28,Lena Silva,lena.silva167@harbordentistry28.example,+91 25238 43823,India,A,2023-12-24,359k,JM
+C1168,Clear Smiles 72,"Okafor, Aarav",aarav.okafor168@clearsmiles72.example,+1 438 563 3326,Canada,C,2020-05-10,,AL
+C1169,Summit Dentistry 62,Jack Brown,jack.brown169@summitdentistry62.example,19478379828,United States,A,23/06/2015,$12.7M,RK
+C1170,Bright Dental 94,Leo Costa,leo.costa170@brightdental94.example,18942802565,United States,A,18/09/2016,,AL
+C1171,Maple Family 67,"Singh, Leo",leo.singh171@maplefamily67.example,+1 915 469 9940,Canada,P,26 Jun 2015,"1,382,000",RK
+C1172,Harbor Dental 95,"Khan, Liam",liam.khan172@harbordental95.example,506-411-2881,United States,P,24/01/2017,"7,532,000",AL
+C1173,Summit Smiles 5,Liam Patel, liam.patel173@summitsmiles5.example ,(921) 239-5351,US,A,09/07/2020,"8,125,000",AL
+C1174,Urban Dental 57,Leo Jones,leo.jones174@urbandental57.example,(970) 956-8208,United States,,2016-12-13,450k,PS
+C1175,Pioneer Oral 75,Isla Dubois,isla.dubois175@pioneeroral75.example,+49 834 390 9558,Deutschland,C,19 Mar 2019,"5,979,000",RK
+C1176,Maple Studio 65,Dev Dubois,dev.dubois176@maplestudio65.example,(416) 419-6741,US,X,02/02/2019,$3.5M,PS
+C1177,Silver Studio 89,Jack Jones,jack.jones177@silverstudio89.example,+61 767 102 4098,Australia,A,2024-07-28,315000,JM
+C1178,Urban Oral 92,Kabir Okafor,KABIR.OKAFOR178@URBANORAL92.EXAMPLE,412-845-2237,United States,A,2018-01-08,,RK
+C1179,Cedar Family 88,Sofia Dubois,SOFIA.DUBOIS179@CEDARFAMILY88.EXAMPLE,+44 542 818 5622,United Kingdom,P,19/05/2021,$19.6M,JM
+C1180,Summit Oral 75,Arjun Garcia,ARJUN.GARCIA180@SUMMITORAL75.EXAMPLE,7053714759,IN,P,18 Apr 2024,$7.4M,PS
+C1181,Harbor Health 10,"Sharma, Mia", mia.sharma181@harborhealth10.example ,341-390-4061,U.S.,A,1 Dec 2023,475000,PS
+C1182,Harbor Smiles 35,Zoe Garcia,zoe.garcia182@harborsmiles35.example,+1 860 196 1482,US,A,2024-01-01,$13.3M,PS
+C1183,Northern Clinic 21,Chloe Silva,CHLOE.SILVA183@NORTHERNCLINIC21.EXAMPLE,+91 44899 18767,India,X,2014-04-14,174k,RK
+C1184,Bright Care 86,"Singh, Rohan",rohan.singh184@brightcare86.example,+49 292 314 1515,Germany,P,17/02/2018,300000,RK
+C1185,Cedar Smiles 95,"Patel, Dev",dev.patel185@cedarsmiles95.example,(680) 501-8386,United States,A,14/04/2024,"8,193,000",RK
+C1186,Clear Health 88,"Dubois, Kabir",KABIR.DUBOIS186@CLEARHEALTH88.EXAMPLE,+1 506 661 2110,United States,A,13 Feb 2024,,RK
+C1187,Summit Clinic 9,"Singh, Liam",liam.singh187@summitclinic9.example,+91 49011 53039,IN,A,27/12/2016,466000,PS
+C1188,Harbor Clinic 85,Ruby Dubois,ruby.dubois188@harborclinic85.example,(813) 020-5149,U.S.,X,15 Oct 2022,289k,AL
+C1189,Northern Health 76,Chloe Kim,chloe.kim189@northernhealth76.example,266-920-8441,US,A,8 Aug 2022,380k,JM
+C1190,Prime Care 94,"Iyer, Anika",anika.iyer190@primecare94.example,00919515336450,IN,C,12/06/2014,$17.5M,AL
+C1191,Cedar Smiles 48,"Rossi, Sofia", sofia.rossi191@cedarsmiles48.example ,+1 767 462 5222,Canada,A,2014-11-28,517k,PS
+C1192,Northern Smiles 15,Sam Kim,sam.kim192@northernsmiles15.example,16066260515,U.S.,A,20 Jan 2024,242000,PS
+C1193,Urban Studio 42,Zoe Singh, zoe.singh193@urbanstudio42.example ,+44 913 374 6503,UK,A,21/04/2020,,AL
+C1194,Cedar Dental 7,Anika Singh,anika.singh194@cedardental7.example,9862147147,India,X,sometime in 2019,$14.9M,AL
+C1195,Clear Health 68,"Rossi, Chloe",chloe.rossi195@clearhealth68.example,+61 565 599 8944,Australia,C,12 Feb 2019,"6,240,000",RK
+C1196,Silver Dental 21,"Muller, Chloe",chloe.muller196@silverdental21.example,17643272500,US,A,13 Nov 2019,"8,658,000",JM
+C1197,Maple Health 18,Ben Rossi,ben.rossi197@maplehealth18.example,+1 688 279 1244,U.S.,X,20 Sep 2017,452k,RK
+C1198,Vista Smiles 11,"Patel, Ivy",ivy.patel198@vistasmiles11.example,+61 612 800 9371,Australia,C,07/03/2017,$1.3M,JM
+C1199,Bright Clinic 90,Aarav Garcia,AARAV.GARCIA199@BRIGHTCLINIC90.EXAMPLE,(579) 480-0434,USA,X,20 Aug 2022,465k,PS
+C1200,Prime Health 32,"Silva, Ethan",ETHAN.SILVA200@PRIMEHEALTH32.EXAMPLE,+44 575 785 8709,England,X,2019-07-07,"8,849,000",RK
+C1201,Harbor Care 84,"Jones, Anika",anika.jones201@harborcare84.example,(645) 174-6993,U.S.,P,2014-05-09,$19.3M,JM
+C1202,Vista Dentistry 25,"Dubois, Leo",leo.dubois202@vistadentistry25.example,+49 453 664 2129,Germany,A,2021-10-18,284k,JM
+C1203,Harbor Orthodontics 81,"Dubois, Ruby",ruby.dubois203@harbororthodontics.example,751-712-4248,USA,A,2023-01-07,349k,PS
+C1204,Cedar Care 48,Aarav Brown, aarav.brown204@cedarcare48.example ,2151770335,India,A,21 Jul 2020,604k,RK
+C1205,Maple Clinic 53,Sam Singh,sam.singh205@mapleclinic53.example,+61 283 793 8811,Australia,P,9 Jan 2014,$7.8M,RK
+C1206,Vista Dental 85,Noah Novak,NOAH.NOVAK206@VISTADENTAL85.EXAMPLE,+44 712 014 0448,England,A,24 Feb 2015,,RK
+C1207,Cedar Orthodontics 63,"Jones, Sofia",sofia.jones207@cedarorthodontics6.example,15635766884,USA,C,15/11/2014,"3,551,000",PS
+C1208,Harbor Smiles 72,Noah Silva,NOAH.SILVA208@HARBORSMILES72.EXAMPLE,+49 911 164 8065,Germany,P,2015-01-01,"4,753,000",JM
+C1209,Cedar Orthodontics 76,"Dubois, Nora", nora.dubois209@cedarorthodontics7.example ,n/a,US,A,2016-10-14,$11.5M,JM
+C1210,Pioneer Care 48,Jack Singh,,+1 653 684 9936,US,A,5 Apr 2023,$18.1M,PS
+C1211,Silver Oral 23,"Khan, Ethan",ethan.khan211@silveroral23.example,n/a,IN,P,13 Oct 2024,,RK
+C1212,Vista Smiles 92,"Muller, Liam",liam.muller212@vistasmiles92.example,+1 677 549 5282,United States,A,2016-10-17,"6,985,000",PS
+C1213,Clear Orthodontics 27,"Brown, Nora",nora.brown213@clearorthodontics2.example,+91-56707-60136,IN,A,04/10/2014,332k,AL
+C1214,Urban Dental 16,Maya Kim,maya.kim214@urbandental16.example,+44 462 874 5623,UK,X,21/11/2023,,AL
+C1215,Pioneer Orthodontics 91,Sofia Patel,sofia.patel215@pioneerorthodontic.example,+61 668 777 7951,Australia,A,22 Dec 2017,$5.4M,PS
+C1216,Cedar Dental 81,Isla Okafor,isla.okafor216@cedardental81.example,555-CALL,IN,A,19/01/2016,293000,JM
+C1217,Harbor Care 43,"Dubois, Maya",maya.dubois217@harborcare43.example,+91 87751 96950,IN,X,2018-07-20,561000,RK
+C1218,Northern Studio 4,Anika Dubois, anika.dubois218@northernstudio4.example ,+1 296 940 7359,US,P,21 May 2015,,RK
+C1219,Northern Studio 19,Mia Okafor,mia.okafor219@northernstudio19.example,(602) 503-0243,US,A,25/10/2022,,RK
+C1220,Summit Health 37,"Okafor, Noah",noah.okafor220@summithealth37.example,00919012068155,India,A,10 Mar 2020,"1,694,000",RK
+C1221,Maple Care 1,"Miller, Kabir", kabir.miller221@maplecare1.example ,985-225-6297,U.S.,A,2023-09-06,"6,255,000",AL
+C1222,Clear Orthodontics 99,Nora Iyer,nora.iyer222@clearorthodontics9.example,911-562-2310,Atlantis,A,15 Apr 2016,111k,AL
+C1223,Prime Family 59,Zoe Dubois,zoe.dubois223@primefamily59.example,+44 814 644 1365,United Kingdom,A,26/11/2017,360000,RK
+C1224,Maple Dentistry 14,Ethan Singh, ethan.singh224@mapledentistry14.example ,+49 507 656 1816,Germany,A,05/09/2020,683k,PS
+C1225,Bright Dentistry 91,"Jones, Ethan",ethan.jones225@brightdentistry91.example,17360763113,U.S.,P,12 Jul 2017,727000,PS
+C1226,Clear Studio 96,Nora Jones,nora.jones226@clearstudio96.example,17962398865,U.S.,P,24/08/2019,"8,676,000",JM
+C1227,Harbor Care 64,Nora Nguyen,nora.nguyen227@harborcare64.example,+91-30123-16284,IN,A,11 Sep 2016,$2.2M,JM
+C1228,Pioneer Oral 30,"Silva, Omar",OMAR.SILVA228@PIONEERORAL30.EXAMPLE,+49 729 681 3454,Germany,X,11/09/2015,$1.8M,AL
+C1229,Maple Care 93,Zoe Muller,zoe.muller229@maplecare93.example,ext 22,Canada,P,2024-09-20,551000,AL
+C1230,Vista Oral 94,Tara Miller,tara.miller230@vistaoral94.example,00919923465014,IN,X,2017-10-05,$12.3M,AL
+C1231,Vista Oral 37,Mia Silva,mia.silva231@vistaoral37.example,+61 603 535 3645,Australia,X,00/00/0000,190000,PS
+C1232,Urban Oral 64,Ethan Nguyen,ethan.nguyen232@urbanoral64.example,+49 769 482 7752,Germany,A,2023-12-04,"4,134,000",RK
+C1233,Vista Dental 25,"Kim, Anika",anika.kim233@vistadental25.example,+91-50501-45172,India,X,2015-09-20,435000,RK
+C1234,Pioneer Dental 63,"Khan, Arjun",arjun.khan234@pioneerdental63.example,+91 93915 21385,IN,X,4 Jul 2015,$13.8M,AL
+C1235,Harbor Oral 23,Ruby Sharma, ruby.sharma235@harbororal23.example ,ext 22,IN,A,19/07/2014,"1,377,000",PS
+C1236,Summit Oral 53,Aarav Silva,aarav.silva236@summitoral53.example,18081790627,US,A,2016-09-13,565000,RK
+C1237,Northern Health 66,"Garcia, Dev", dev.garcia237@northernhealth66.example ,ext 22,IN,X,10 Jul 2017,"4,246,000",JM
+C1238,Pioneer Smiles 94,Ruby Khan,RUBY.KHAN238@PIONEERSMILES94.EXAMPLE,00914049079690,India,A,2020-11-14,609k,PS
+C1239,Maple Studio 12,"Kim, Ethan",ethan.kim239@maplestudio12.example,+49 877 291 5039,Germany,A,10/12/2014,$8.4M,RK

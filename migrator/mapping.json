@@ -1,0 +1,26 @@
+{
+  "_comment": "Lookup tables (status_map, country_map) are read by transform.py. The per-field entries document the column to property map; the wiring itself lives in transform.py.",
+  "company": {
+    "cust_id":    {"to": "legacy_id",     "transform": "trim"},
+    "cust_name":  {"to": "name",          "transform": "company_name"},
+    "country":    {"to": "country",       "transform": "country_iso2"},
+    "annual_rev": {"to": "annualrevenue", "transform": "money"},
+    "email":      {"to": "domain",        "transform": "domain_from_email"}
+  },
+  "contact": {
+    "cust_id":      {"to": "legacy_id",         "transform": "trim"},
+    "email":        {"to": "email",             "transform": "email"},
+    "contact_name": {"to": "firstname,lastname", "transform": "person_name"},
+    "phone":        {"to": "phone",             "transform": "phone_e164"},
+    "status":       {"to": "lifecyclestage",    "transform": "lifecycle"},
+    "created":      {"to": "legacy_created_date", "transform": "date_iso"},
+    "country":      {"to": "country",           "transform": "country_iso2"}
+  },
+  "status_map": {"A": "customer", "P": "lead", "C": "marketingqualifiedlead", "X": "other"},
+  "country_map": {
+    "US": "US", "USA": "US", "U.S.": "US", "UNITED STATES": "US",
+    "GB": "GB", "UK": "GB", "UNITED KINGDOM": "GB", "ENGLAND": "GB",
+    "IN": "IN", "INDIA": "IN", "DE": "DE", "GERMANY": "DE", "DEUTSCHLAND": "DE",
+    "CA": "CA", "CANADA": "CA", "AU": "AU", "AUSTRALIA": "AU"
+  }
+}
