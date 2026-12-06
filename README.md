@@ -6,6 +6,15 @@ A safe way to move a client's customers from an old system into a new CRM: **dry
 
 ![Live migration report](docs/live-run-report.png)
 
+## Live reports (click to view)
+
+Hosted on GitHub Pages - the four runs from `make demo`, exactly as generated:
+
+- [Dry run](https://prayas0709.github.io/crm-onboarding-migrator/reports/sample-1-dry-run.html) - all reads, zero writes, the exact diff each row would produce
+- [Live run under injected faults](https://prayas0709.github.io/crm-onboarding-migrator/reports/sample-2-live-run-under-faults.html) - 1-in-9 writes rate limited, 1-in-13 server errors, 91 retries, 0 failed rows
+- [Idempotent re-run](https://prayas0709.github.io/crm-onboarding-migrator/reports/sample-3-idempotent-rerun.html) - 204 unchanged, 0 created
+- [Rollback](https://prayas0709.github.io/crm-onboarding-migrator/reports/sample-4-rollback.html) - CRM restored to its exact starting state
+
 ## The client problem
 
 Brightwave is retiring a 10-year-old customer database and moving to a new CRM. The export is messy: phones in six formats, three date formats, missing and malformed emails, duplicate customers, free-text countries. Some customers were already keyed into the new CRM by hand. The sales team cannot lose a customer, double-contact one, or have the CRM data silently overwritten. If something goes wrong halfway, they need to undo it.
