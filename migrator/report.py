@@ -87,7 +87,7 @@ td{{padding:9px 14px;border-top:1px solid #1d2748;vertical-align:top;font-size:1
 .pill{{display:inline-block;padding:2px 10px;border-radius:99px;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c);font-weight:600;font-size:12.5px;white-space:nowrap}}
 .plan,.warn{{margin:6px 0 0;padding-left:0;list-style:none;font-size:13px;color:#9fb0d9}}.warn{{color:#fbbf6a}}
 .tl{{list-style:none;padding:0;margin:0;max-height:340px;overflow:auto;background:#131a33;border:1px solid #243058;border-radius:12px;padding:8px 16px}}.tl li{{padding:5px 0;border-bottom:1px solid #1d2748;font-size:13px;color:#8b97b8}}.tl time{{color:#5f6c92;margin-right:10px;font-family:ui-monospace,monospace}}.tl b{{color:#e6e9f2;margin-right:8px}}
-.hint{{color:#8b97b8;font-size:13px}}footer{{margin-top:40px;color:#5f6c92;font-size:12px}}</style>
+.hint{{color:#8b97b8;font-size:13px}}footer{{margin-top:40px;color:#5f6c92;font-size:12px}}@media (max-width:760px){{body{{padding:14px}}table{{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}th,td{{font-size:12px;white-space:normal}}h1{{font-size:20px}}}}</style>
 <div class="wrap"><div class="top"><h1>{title}</h1><span class="badge">{slabel}</span></div>
 <p class="sub">Run <code>{e(run_id)}</code> · {e(run["started_at"].replace("T", " ")[:19])} UTC · source <code>{e(run["source"])}</code></p>
 <p class="sub">{e(note)}</p>
